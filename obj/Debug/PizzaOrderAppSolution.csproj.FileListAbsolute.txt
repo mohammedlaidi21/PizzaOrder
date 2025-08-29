@@ -1,0 +1,10 @@
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\bin\Debug\PizzaOrderAppSolution.exe.config
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\bin\Debug\PizzaOrderAppSolution.exe
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\bin\Debug\PizzaOrderAppSolution.pdb
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\obj\Debug\PizzaOrderAppSolution.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\obj\Debug\PizzaOrderAppSolution.Form1.resources
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\obj\Debug\PizzaOrderAppSolution.Properties.Resources.resources
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\obj\Debug\PizzaOrderAppSolution.csproj.GenerateResource.cache
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\obj\Debug\PizzaOrderAppSolution.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\obj\Debug\PizzaOrderAppSolution.exe
+C:\Users\pc\Desktop\C#-Level1\Projects\PizzaOrderAppSolution\obj\Debug\PizzaOrderAppSolution.pdb
